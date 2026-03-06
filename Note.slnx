@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../NoteTestApi/NoteTestApi.csproj" Id="5e254a39-4694-4d03-af76-c6a636c7840b" />
+  <Project Path="NoteAPI.csproj" />
+</Solution>
